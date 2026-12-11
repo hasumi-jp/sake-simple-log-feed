@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>酒レポ（SakeRepo）サポート & プライバシーポリシー</title>
+  <meta name="description" content="iOSアプリ「酒レポ（SakeRepo）」の公式サポートページおよびプライバシーポリシーです。">
+  <style>
+    :root {
+      --washi: #F7F4EC;
+      --washi-card: #FFFFFF;
+      --sumi: #2B2B2B;
+      --sumi-muted: #66635B;
+      --ai: #1F3A5F;
+      --ai-soft: rgba(31, 58, 95, 0.08);
+      --kohaku: #C8860A;
+      --crimson: #B90E28;
+      --border: rgba(31, 58, 95, 0.14);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      background-color: var(--washi);
+      color: var(--sumi);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--washi) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 20px 24px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .logo-mark {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--crimson);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 24px;
+      box-shadow: 0 3px 10px rgba(185, 14, 40, 0.22);
+      flex-shrink: 0;
+    }
+    .brand-title h1 {
+      margin: 0;
+      font-size: 1.35rem;
+      color: var(--ai);
+      letter-spacing: 0.02em;
+    }
+    .brand-title p {
+      margin: 2px 0 0;
+      font-size: 0.86rem;
+      color: var(--sumi-muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--ai-soft);
+      border-radius: 999px;
+      padding: 3px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--ai);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active {
+      background: var(--ai);
+      color: #FFFFFF;
+    }
+    nav.anchor-nav {
+      display: flex;
+      gap: 10px;
+      margin-top: 18px;
+      flex-wrap: wrap;
+    }
+    nav.anchor-nav a {
+      text-decoration: none;
+      color: var(--ai);
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    nav.anchor-nav a:hover {
+      background: var(--ai-soft);
+    }
+    main {
+      padding: 28px 20px 64px;
+    }
+    section.card {
+      background: var(--washi-card);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      box-shadow: 0 4px 16px rgba(31, 58, 95, 0.05);
+    }
+    h2 {
+      margin: 0 0 16px;
+      font-size: 1.25rem;
+      color: var(--ai);
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--ai-soft);
+    }
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 1.02rem;
+      color: var(--sumi);
+    }
+    p, li {
+      font-size: 0.95rem;
+      color: var(--sumi);
+    }
+    ul {
+      padding-left: 1.3rem;
+      margin: 8px 0 16px;
+    }
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--ai);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.94rem;
+      padding: 12px 22px;
+      border-radius: 10px;
+      margin-top: 8px;
+      transition: opacity 0.15s ease;
+    }
+    .cta-button:hover {
+      opacity: 0.9;
+    }
+    .faq-item {
+      background: var(--washi);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 12px;
+    }
+    .faq-item strong {
+      display: block;
+      color: var(--ai);
+      margin-bottom: 4px;
+    }
+    .faq-item p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--sumi-muted);
+    }
+    .meta-date {
+      font-size: 0.84rem;
+      color: var(--sumi-muted);
+      margin-bottom: 16px;
+    }
+    footer {
+      text-align: center;
+      padding: 24px 20px 40px;
+      font-size: 0.82rem;
+      color: var(--sumi-muted);
+    }
+    [data-lang="en"] { display: none; }
+    body.lang-en [data-lang="ja"] { display: none; }
+    body.lang-en [data-lang="en"] { display: block; }
+    body.lang-en span[data-lang="en"],
+    body.lang-en a[data-lang="en"] { display: inline-flex; }
+    span[data-lang="ja"], a[data-lang="ja"] { display: inline-flex; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <div class="brand">
+          <div class="logo-mark" aria-hidden="true">酒</div>
+          <div class="brand-title">
+            <h1 data-lang="ja">酒レポ（SakeRepo）</h1>
+            <h1 data-lang="en">SakeRepo (酒レポ)</h1>
+            <p data-lang="ja">日本酒シンプル記録アプリ — 公式サポート & プライバシーポリシー</p>
+            <p data-lang="en">Sake Tasting Journal for iOS — Support & Privacy Policy</p>
+          </div>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" id="btn-ja" onclick="setLang('ja')">日本語</button>
+          <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+
+      <nav class="anchor-nav">
+        <a href="#support" data-lang="ja">サポート・お問い合わせ</a>
+        <a href="#privacy" data-lang="ja">プライバシーポリシー</a>
+        <a href="#support" data-lang="en">Support & FAQ</a>
+        <a href="#privacy" data-lang="en">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- SUPPORT (JA) -->
+    <section id="support" class="card">
+      <div data-lang="ja">
+        <h2>サポート・お問い合わせ</h2>
+        <p>「酒レポ（SakeRepo）」をご利用いただきありがとうございます。不具合のご報告・機能のご要望・銘柄データの追加リクエスト・その他お問い合わせは、下記の公式サポート窓口（GitHub Issues）よりお気軽にご連絡ください。</p>
+        <p>
+          <a class="cta-button" href="https://github.com/hasumi-jp/sake-simple-log-feed/issues" target="_blank" rel="noopener noreferrer">
+            お問い合わせ窓口を開く（GitHub Issues）
+          </a>
+        </p>
+
+        <h3>よくあるご質問（FAQ）</h3>
+        <div class="faq-item">
+          <strong>Q. 機種変更時にデータを引き継ぐにはどうすればよいですか？</strong>
+          <p>アプリ内の「マイページ」タブ →「バックアップを書き出す」から、写真を含むすべての記録を1つのファイルとして iCloud Drive 等に保存できます。新しい端末で「バックアップを読み込む」を選択するだけで復元できます。</p>
+        </div>
+        <div class="faq-item">
+          <strong>Q. 記録したデータはどこに保存されますか？他の人に見られませんか？</strong>
+          <p>あなたが記録した日本酒メモや写真は、お使いの iPhone 本体内にのみ保存されます。外部サーバーに自動送信されたり、他のユーザーに公開されたりすることは一切ありません。</p>
+        </div>
+        <div class="faq-item">
+          <strong>Q. 電波のないお店でも使えますか？</strong>
+          <p>はい。内蔵の酒蔵・銘柄データ（約2,000蔵・5,400銘柄）およびご自身の記録・分析機能はすべてオフラインで動作します。</p>
+        </div>
+      </div>
+
+      <!-- SUPPORT (EN) -->
+      <div data-lang="en">
+        <h2>Support & Contact</h2>
+        <p>Thank you for using <strong>SakeRepo</strong>! If you encounter a bug, have a feature request, or would like to suggest additional breweries or sake brands, please reach out via our official support board on GitHub Issues.</p>
+        <p>
+          <a class="cta-button" href="https://github.com/hasumi-jp/sake-simple-log-feed/issues" target="_blank" rel="noopener noreferrer">
+            Open Support Board (GitHub Issues)
+          </a>
+        </p>
+
+        <h3>Frequently Asked Questions</h3>
+        <div class="faq-item">
+          <strong>Q. How do I transfer my logs to a new iPhone?</strong>
+          <p>Go to the "My Page" tab and tap "Export Backup" to save all your tasting logs and photos into a single file (e.g., to iCloud Drive). On your new device, tap "Import Backup" to restore everything.</p>
+        </div>
+        <div class="faq-item">
+          <strong>Q. Are my tasting notes private?</strong>
+          <p>Yes, 100%. All logs and photos you create are stored locally on your device. They are never uploaded to our servers or shared publicly.</p>
+        </div>
+        <div class="faq-item">
+          <strong>Q. Does the app work offline?</strong>
+          <p>Yes. Recording, browsing, prefecture map analytics, and the built-in catalog of 5,400+ brands work completely offline.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY POLICY -->
+    <section id="privacy" class="card">
+      <div data-lang="ja">
+        <h2>プライバシーポリシー</h2>
+        <p class="meta-date">制定日：2026年12月11日</p>
+        <p>本プライバシーポリシーは、iOSアプリ「酒レポ（英名：SakeRepo）」（以下「本アプリ」）における利用者情報の取り扱いについて定めるものです。</p>
+
+        <h3>1. 個人情報の収集について</h3>
+        <p>本アプリはアカウント登録機能を設けておらず、氏名・メールアドレス・電話番号・位置情報などの個人情報を収集しません。</p>
+
+        <h3>2. 記録データ・写真の取り扱いについて</h3>
+        <ul>
+          <li>ユーザーが本アプリに入力した記録データ（銘柄情報、評価、テイスティングメモ、設定情報等）および添付した写真は、すべてお使いの端末内ストレージ（SwiftData）にのみ保存されます。</li>
+          <li>写真の添付には iOS 標準の写真ピッカー（<code>PhotosPicker</code>）を使用しており、ユーザーが明示的に選択した画像以外へ本アプリがアクセスすることはありません。</li>
+        </ul>
+
+        <h3>3. バックアップファイルについて</h3>
+        <p>本アプリのバックアップ機能で書き出されるファイルは、ユーザーご自身が選択した保存先（iCloud Drive や端末内の「ファイル」アプリ等）に出力されます。開発者がその内容を取得・閲覧することはありません。</p>
+
+        <h3>4. 外部通信について</h3>
+        <p>本アプリは、「制作者の記録」タブにおける最新レビュー記事および画像を取得する目的でのみ、GitHub（<code>raw.githubusercontent.com</code> / <code>api.github.com</code>）へ HTTPS 通信を行います。この通信において利用者を識別するデータの送信や行動追跡（トラッキング）は行いません。</p>
+
+        <h3>5. 広告配信・アクセス解析ツールについて</h3>
+        <p>本アプリには第三者の広告配信 SDK やアクセス解析・トラッキング SDK は一切組み込まれておらず、利用者データの第三者提供も行いません。</p>
+
+        <h3>6. プライバシーポリシーの変更</h3>
+        <p>本アプリのアップデート等に伴い本ポリシーを変更する場合は、本ページにて最新の内容を公表いたします。</p>
+
+        <h3>7. お問い合わせ先</h3>
+        <p>本ポリシーに関するご質問・お問い合わせは、上記サポート窓口（<a href="https://github.com/hasumi-jp/sake-simple-log-feed/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>）までご連絡ください。</p>
+      </div>
+
+      <div data-lang="en">
+        <h2>Privacy Policy</h2>
+        <p class="meta-date">Effective Date: December 11, 2026</p>
+        <p>This Privacy Policy explains how the iOS application <strong>SakeRepo (酒レポ)</strong> ("the App") handles user information.</p>
+
+        <h3>1. No Collection of Personal Data</h3>
+        <p>The App does not require user registration and does not collect personal information such as your name, email address, phone number, or location data.</p>
+
+        <h3>2. Local Storage of Logs and Photos</h3>
+        <ul>
+          <li>All tasting logs, ratings, notes, preferences, and attached photos you create in the App are stored exclusively on your device using Apple's local SwiftData framework.</li>
+          <li>Photo selection uses Apple's system <code>PhotosPicker</code>. The App only receives the specific images you choose and never accesses the rest of your photo library.</li>
+        </ul>
+
+        <h3>3. User-Managed Backups</h3>
+        <p>When you use the Export Backup feature, the backup file is saved directly to the location you choose (such as your own iCloud Drive or local Files). The developer has no access to your backup files.</p>
+
+        <h3>4. Network Requests</h3>
+        <p>The App connects via HTTPS to GitHub (<code>raw.githubusercontent.com</code> / <code>api.github.com</code>) solely to download read-only curated sake reviews for the "Creator's Log" tab. No personal identifiers or tracking data are transmitted.</p>
+
+        <h3>5. No Ads or Third-Party Analytics</h3>
+        <p>The App contains no advertising SDKs, third-party analytics SDKs, or cross-app tracking technologies, and never sells or shares user data with third parties.</p>
+
+        <h3>6. Changes to This Policy</h3>
+        <p>If this Privacy Policy is updated in future versions of the App, the revised policy will be posted on this page.</p>
+
+        <h3>7. Contact</h3>
+        <p>If you have any questions about this Privacy Policy, please contact us via our <a href="https://github.com/hasumi-jp/sake-simple-log-feed/issues" target="_blank" rel="noopener noreferrer">Support Board (GitHub Issues)</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Shogo Hasumi · 酒レポ (SakeRepo)</p>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('lang-en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('ja')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
